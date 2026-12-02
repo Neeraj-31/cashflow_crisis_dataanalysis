@@ -57,5 +57,4 @@ python -m src.sanity                                              # also runs th
 python -m src.reporting.write_report ; python -m src.reporting.write_short_report ; python -m src.reporting.write_explainer ; python -m src.reporting.write_slides
 ```
 
-Rules: settings only in `configs/config.yaml`; randomness only via `src.config.rng()`; no number is typed into a report
-(every one is read from `reports/tables/`).
+
