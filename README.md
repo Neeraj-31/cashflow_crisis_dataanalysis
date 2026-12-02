@@ -4,17 +4,6 @@ A layered, self-referential monitor: each firm is judged against its own history
 (Foundations of Data Science). Case studies NMC Health and Jyoti Structures, an India cohort, a US EDGAR panel
 and a simulation study.
 
-## Start here
-
-| If you want to… | Open |
-|---|---|
-| Understand the whole project in plain words | `reports/explainer.html` (or `.pdf`) |
-| Read the short report (5 pages) | `reports/report_short.pdf` (or `.md` / `.html`) |
-| Read the full write-up | `reports/report.md` |
-| Present it | `reports/slides.html` (arrow keys to navigate) |
-| See what was promised before the results | `docs/PREREGISTRATION.md` |
-| See why each judgement call was made | `docs/decision_log.md` |
-| Change a threshold, window or seed | `configs/config.yaml` (the only place settings live) |
 
 ## What is where
 
@@ -44,19 +33,6 @@ src/                       all code (run as python -m src.<module>)
   sanity.py                automated sanity checks (incl. "every reported number traces to a table")
   reporting/               builds report.md, explainer.html/.pdf, slides.html and the figures
 
-reports/                   everything generated; nothing here is edited by hand
-  report.md, explainer.*, slides.html
-  figures/                 all PNG figures
-  tables/                  every number used anywhere, grouped by file prefix:
-    sim_*                    simulation (H3, H4, H5, masking index)
-    nmc_*, jyoti_*, ratios_*, layer*  case studies (legacy EDA, Layers 0-2)
-    real_*, hypotheses.csv   archetypes and the H1-H6 verdicts
-    cohort_*                 India cohort
-    edgar_*                  US EDGAR panel results
-    robust_*                 robustness checks
-    posthoc_*                post-hoc review checks (exploratory)
-    eda_*                    design-choice EDA
-    sanity_checks.csv        result of python -m src.sanity
 
 docs/
   PREREGISTRATION.md       hypotheses, rules, and the deviations log (s.10)
